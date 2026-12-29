@@ -26,8 +26,8 @@ GenomeVision loads large DNA sample datasets from CSV files and provides tools t
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Firestone82/GenomeVision.git
-   cd GenomeVision
+   git clone https://github.com/Firestone82/genome-vision.git
+   cd genome-vision
    ```
 
 2. Build the project:
@@ -37,7 +37,7 @@ GenomeVision loads large DNA sample datasets from CSV files and provides tools t
 
 3. Run the application:
    ```bash
-   java -jar target/GenomeVision-*.jar
+   mvn exec:java -Dexec.mainClass=cz.mik0486.semestralproject.Main
    ```
 
 ### Input data format
@@ -46,4 +46,4 @@ CSV with sample identifiers in the first row and probe IDs with intensity values
 
 ## License
 
-MIT License
+[MIT](LICENSE)
